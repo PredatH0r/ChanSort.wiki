@@ -3,7 +3,7 @@ How does it work?
 1. **You need a USB stick or SD-card** depending on your TV model.  
 FAT32 formatting will always work, NTFS may or may not.
 +  **Plug the stick in your TV and export the channel list**:  
-Instructions for Samsung, LG, Panasonic, Toshiba TVs
+Instructions for [[Samsung]], [[LG]], [[Panasonic]], [[Toshiba]] TVs
 +  **Plug the stick in your PC and edit the file** with ChanSort.  
 Keep a copy on your PC, you can use it later as a reference list.
 +  **Plug the stick in your TV and import the modified list**
@@ -11,7 +11,7 @@ Keep a copy on your PC, you can use it later as a reference list.
 
 Troubleshooting
 ---
-Please take a look at the current threads in the forum if the problem is already being discussed.
+Please take a look at the [Forum](https://github.com/PredatH0r/ChanSort/issues) if the problem is already being discussed.  
 Otherwise you can [send me an email](mailto:horst@beham.biz) **including your .SCM/.TLL-file**.
 
 Links
