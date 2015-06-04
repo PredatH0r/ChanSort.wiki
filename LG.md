@@ -2,12 +2,12 @@ They way LG labels its products makes it really difficult to provide general inf
 Each series contains models with different operating systems/firmwares/file formats, and they all receive different updates over time. 
 And almost every animal in this firmware zoo has some defects in the way it handles channel lists.
 
-In most cases editing the channel list works fine if you follow these rules
--  DO NOT TRY TO MODIFY A PREDEFINED LIST:  
+In most cases editing the channel list works fine if you follow these rules:
+-  DO NOT TRY TO MODIFY A PREDEFINED LIST  
 During installation of the TV or after a factory reset you are asked to select a cable or satellite provider. If you pick any specific provider, the TV will use a predefined list and may malfunction when you edit that list. 
 You need to select "full", "none" or "other" and then use "Blind scan" or "Network scan" during installation. This will take longer, but produces a list that can be modified.
--  DO NOT LOAD FILES FROM OTHER MODELS OR OLDER FIRMWARE VERSIONS
--  AFTER INSTALLING A FIRMWARE UPDATE, MAKE A FACTORY RESET AND A NEW CHANNEL SEARCH  
+-  DO NOT LOAD FILES FROM OTHER MODELS OR OLDER FIRMWARE
+-  AFTER A FIRMWARE UPDATE, MAKE A FACTORY RESET AND RUN A CHANNEL SEARCH  
 You can save the old channel list first and use it later as a reference list to reorder the new list. But DON'T load the old list back into the TV.
 
 Even if you follow these rules, some users report of channels being randomly moved / deleted while zapping or putting the TV in standby. Other users with the very same model report that it works like a charm.
