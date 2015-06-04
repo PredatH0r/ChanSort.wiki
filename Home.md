@@ -1,8 +1,11 @@
 How does it work?
 ---
-1. **You need a USB stick or SD-card** depending on your TV model. FAT32 formatting will always work, NTFS may or may not.
-+  **Plug the stick in your TV and export the channel list**: Instructions for Samsung, LG, Panasonic, Toshiba TVs
-+  **Plug the stick in your PC and edit the file** with ChanSort. Keep a copy on your PC, you can use it later as a reference list.
+1. **You need a USB stick or SD-card** depending on your TV model.  
+FAT32 formatting will always work, NTFS may or may not.
++  **Plug the stick in your TV and export the channel list**:  
+Instructions for Samsung, LG, Panasonic, Toshiba TVs
++  **Plug the stick in your PC and edit the file** with ChanSort.  
+Keep a copy on your PC, you can use it later as a reference list.
 +  **Plug the stick in your TV and import the modified list**
 +  **Make a donation** if you like the program
 
