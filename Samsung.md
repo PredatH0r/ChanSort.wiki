@@ -1,6 +1,3 @@
-Samsung
-===
-
 J series
 ---
 see as C...H series below.
