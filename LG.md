@@ -28,7 +28,7 @@ Good news is that LG re-enabled access to the In-Start menu with regular remote 
 -  press and hold _Settings_
 -  wait until a popup with program information opens
 -  quickly press "1105" + OK on your remote control
--  select "USB Close"
+-  select "USB Cloning"
 
 2012 Series (CS, LM, LS, PM)
 ---
