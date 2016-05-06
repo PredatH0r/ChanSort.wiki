@@ -1,3 +1,5 @@
+Copy order from a reference file
+----
 If you don't want to create a list from scratch, you can use ChanSort's "Apply order from a reference list" function to copy the order from another file and apply it to your current channel list.
 Any of the TV channel list formats supported by ChanSort can be used as a reference list. This includes the various manufacturer and model specific file formats, as well as neutral .txt and .csv text files.
 
@@ -18,10 +20,5 @@ To solve the problem, you use the advanced mode and first only apply the referen
 
 Where can I get a pre-ordered list?
 -----
-I'm hoping that ChanSort users will upload and share their customized lists so I can link them here.
-Lists bundled with ChanSort can be found on [GitHub](https://github.com/PredatH0r/ChanSort/tree/master/source/ChanSort/ReferenceLists):
-Austria Astra 19.2E ORF, free HD
-Austria LIWEST
-Germany Astra 19.2E free HD
-Germany Astra 19.2E HD+
-
+I'm hoping that ChanSort users will upload and share their customized lists so I can link them here or add them to the next ChanSort update.   
+[Reference lists included in ChanSort](https://github.com/PredatH0r/ChanSort/tree/master/source/ChanSort/ReferenceLists)
