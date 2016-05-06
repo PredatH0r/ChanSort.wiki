@@ -1,13 +1,14 @@
 How does it work?
 ---
 1. **Plug a USB stick in your TV** and export the channel list.  
-+  **Plug the stick in your PC** and edit the file with ChanSort.  
++  **Plug the stick in your PC**. 
++ Edit the file with ChanSort.  
 +  **Plug the stick in your TV again** and import the modified list.
 +  **Make a donation** if you like the program.
 
 Instructions for [[Hisense]], [[LG]], [[Panasonic]], [[Samsung]] TVs
 
-TIP: Keep a copy of the list on your PC, you can use it as a reference list and apply the same ordering to other files (newer lists of from your other TVs).
+TIP: Keep a copy of the file on your PC, you can use it as a reference list and apply the same ordering to other files (newer lists of from your other TVs).
 
 Troubleshooting
 ---
