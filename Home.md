@@ -12,7 +12,7 @@ TIP: Keep a copy of the list on your PC, you can use it as a reference list and 
 Troubleshooting
 ---
 Please take a look at the [Forum](https://github.com/PredatH0r/ChanSort/issues) if the problem is already being discussed.  
-Otherwise you can [send me an email](mailto:horst@beham.biz) **including your .SCM/.TLL-file**.
+Otherwise you can [send me an email](mailto:horst@beham.biz) **including your TV's channel file**.
 
 Links
 ---
