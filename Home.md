@@ -5,7 +5,7 @@ How does it work?
 +  **Plug the stick in your TV again** and import the modified list.
 +  **Make a donation** if you like the program.
 
-Instructions for [[Samsung]], [[LG]], [[Panasonic]], [[Toshiba]] TVs
+Instructions for [[Hisense]], [[LG]], [[Panasonic]], [[Samsung]] TVs
 
 TIP: Keep a copy of the list on your PC, you can use it as a reference list and apply the same ordering to other files (newer lists of from your other TVs).
 
