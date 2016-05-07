@@ -1,6 +1,6 @@
-They way LG labels its products makes it really difficult to provide general information. 
-Each series contains models with different operating systems/firmwares/file formats, and they all receive different updates over time. 
-And almost every animal in this firmware zoo has some defects in the way it handles channel lists.
+They way LG labels its products makes it difficult to provide general information about what works and what doesn't. 
+Each series contains models with different firmwares and file formats, and both can changed over time by updates. 
+Many firmware versions also include defects in the way they handle channel lists, so they may fail or become erratic after importing a channel list. 
 
 In most cases editing the channel list works fine if you follow these rules:
 -  DO NOT TRY TO MODIFY A PREDEFINED LIST  
@@ -11,7 +11,7 @@ You need to select "full", "none" or "other" and then use "Blind scan" or "Netwo
 You can save the old channel list first and use it later as a reference list to reorder the new list. But DON'T load the old list back into the TV.
 
 Even if you follow these rules, some users report of channels being randomly moved / deleted while zapping or putting the TV in standby. Other users with the very same model report that it works like a charm.
-Unfortunately there is no way of telling you wether it will work on your TV or not. You'll have to try it yourself.
+Unfortunately there is no way of telling you whether it will work on your TV or not. You'll have to try it yourself.
 
 2014-2015 Series (LB, UB)
 ---
