@@ -9,7 +9,7 @@ Wie funktioniert es?
 +  **Schließen Sie den USB-Stick wieder am Fernseher an** und importieren Sie die geänderte Senderliste.
 +  **Senden Sie eine Spende** wenn Sie ChanSort hilfreich fanden.
 
-Export/Import-Anleitung für [[Hisense](Hisense_de)], [[LG]], [[Panasonic]], [[Samsung]] TVs
+Export/Import-Anleitung für [Hisense](Hisense_de), [[LG]], [[Panasonic]], [[Samsung]] TVs
 
 TIPP: Behalten Sie eine Kopie der Senderlistendatei auf Ihrem PC. Sie können Sie später als Vorlagendatei verwenden, um andere bzw. neuere Senderlisten in die gleiche Reihenfolge zu bringen. Das funktioniert auch bei Geräten unterschiedlicher Hersteller.
 
