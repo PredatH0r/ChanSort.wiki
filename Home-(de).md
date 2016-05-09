@@ -5,7 +5,7 @@ Wie funktioniert es?
 ---
 1. **Schließen Sie einen USB-Stick an Ihren Fernseher an** und exportieren Sie die Senderliste.  
 +  **Schließen Sie den USB-Stick an Ihren PC an**. 
-+ [[Bearbeiten Sie die Liste]] mit ChanSort.  
++ [Bearbeiten Sie die Liste](Edit-the-list-with-ChanSort) mit ChanSort.  
 +  **Schließen Sie den USB-Stick wieder am Fernseher an** und importieren Sie die geänderte Senderliste.
 +  **Senden Sie eine Spende** wenn Sie ChanSort hilfreich fanden.
 
