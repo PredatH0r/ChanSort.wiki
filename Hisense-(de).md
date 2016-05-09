@@ -1,3 +1,6 @@
+[![EN](http://beham.biz/chansort/flag_en.png)](https://github.com/PredatH0r/ChanSort/wiki/Hisense)
+[![DE](http://beham.biz/chansort/flag_de.png)](https://github.com/PredatH0r/ChanSort/wiki/Hisense-(de))
+
 Unterstützte Dateiformate
 ---
 Ab Version 2016-05-07 unterstützt ChanSort das "channel.db" Dateiformat der neusten Hisense UHD Smart-TV Serie.
