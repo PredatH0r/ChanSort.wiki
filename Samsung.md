@@ -1,4 +1,4 @@
-J series
+J, K, M, MU, Q series
 ---
 see as C...H series below.
 This series uses a different file format and creates .zip files on the stick instead of .scm.
