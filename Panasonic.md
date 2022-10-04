@@ -1,12 +1,29 @@
-Method 1 (newer Models / Software)
+2022 LS and LX series (Android)
 ---
+MENU / Picture / Picture mode / User defined / Contrast / 6x OK
+A secret menu opens.  
+Scroll down to "Hotel Menu" and press OK.  
+Select "Hotel Mode Activate" and press OK.  
+Now you can scroll down and use "TV to USB" and "USB to TV" functions.  
 
+When using "TV to USB", *DO NOT UNPLUG the stick immediately*. The TV *very often* does not cleanly close the files, causing a corrupt tv.db database file.  
+Unfortunately the function to safely remove a USB stick is missing on these models. The workaround is to:  
+Press HOME, Settings, Device, Info, Reboot. When the screen turns black, unplug the USB stick.
+
+
+Android models before 2022 LS and LX
+---
+unfortunately the data exported by these models is of no use.
+
+
+Non-Android models Method 1 (newer Models / Software)
+---
 - Plug a USB Stick into one of the ports of your TV 
 - Select the menu option "Setup / Other Settings / Channel List Transfer" (or similar)
 
-Method 2 (older Models / Software)
----
 
+Non-Android models Method 2 (older Models / Software)
+---
 To transfer your channel list you need an SD-Card and create an empty folder or file named "[hotel.pwd](http://sourceforge.net/projects/chansort/files/Misc/hotel.zip/download)".
 
 When you insert the SD-card in your TV you are prompted for a password:
