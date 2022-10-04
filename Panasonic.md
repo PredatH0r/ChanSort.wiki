@@ -7,7 +7,7 @@ Scroll down to "Hotel Menu" and press OK.
 Select "Hotel Mode Activate" and press OK.  
 Now you can scroll down and use "TV to USB" and "USB to TV" functions.  
 
-When using "TV to USB", *DO NOT UNPLUG the stick immediately*. The TV *very often* does not cleanly close the files, causing a corrupt tv.db database file.  
+When using "TV to USB", **DO NOT UNPLUG the stick** immediately. The TV quite often fails to write all data to the stick before unplugging.  
 Unfortunately the function to safely remove a USB stick is missing on these models. The workaround is to:  
 Press HOME, Settings, Device, Info, Reboot. When the screen turns black, unplug the USB stick.
 
