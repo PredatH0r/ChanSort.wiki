@@ -1,6 +1,7 @@
 2022 LS and LX series (Android)
 ---
-MENU / Picture / Picture mode / User defined / Contrast / 6x OK
+MENU / Picture / Picture mode / User defined / Contrast / 6x OK  
+
 A secret menu opens.  
 Scroll down to "Hotel Menu" and press OK.  
 Select "Hotel Mode Activate" and press OK.  
