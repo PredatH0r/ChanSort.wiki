@@ -10,7 +10,7 @@ Now you can scroll down and use "TV to USB" and "USB to TV" functions.
 When using "TV to USB", **DO NOT UNPLUG** the stick, even when the TV says "ok".  
 (Quite often not all data has been written to the stick at that point and the list is broken.)    
 Unfortunately the function to safely remove a USB stick is missing on these models. The workaround is to:  
-Press HOME, Settings, Device, Info, Reboot. When the screen turns black, unplug the USB stick.
+**Press HOME, Settings, Device, Info, Reboot**. When the screen turns black, unplug the USB stick.
 
 
 Android models before 2022 LS and LX
