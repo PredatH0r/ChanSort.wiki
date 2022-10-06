@@ -4,10 +4,10 @@
 Wie funktioniert es?
 ---
 1. **Schließen Sie einen USB-Stick an Ihren Fernseher an** und exportieren Sie die Senderliste.  
-+  **Schließen Sie den USB-Stick an Ihren PC an**. 
-+ [Bearbeiten Sie die Liste](Edit-the-list-with-ChanSort) mit ChanSort.  
-+  **Schließen Sie den USB-Stick wieder am Fernseher an** und importieren Sie die geänderte Senderliste.
-+  **Senden Sie eine Spende** wenn Sie ChanSort hilfreich fanden.
+1.  **Schließen Sie den USB-Stick an Ihren PC an**. 
+1. [Bearbeiten Sie die Liste](Edit-the-list-with-ChanSort) mit ChanSort.  
+1.  **Schließen Sie den USB-Stick wieder am Fernseher an** und importieren Sie die geänderte Senderliste.
+1.  **Senden Sie eine Spende** wenn Sie ChanSort hilfreich fanden.
 
 Export/Import-Anleitung für [Hisense](Hisense-(de)), [[LG]], [[Panasonic]], [[Samsung]] TVs
 
