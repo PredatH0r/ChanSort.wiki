@@ -4,10 +4,10 @@
 How does it work?
 ---
 1. **Plug a USB stick in your TV** and export the channel list.  
-+  **Plug the stick in your PC**. 
-+ [[Edit the list with ChanSort]].  
-+  **Plug the stick in your TV again** and import the modified list.
-+  **Make a donation** if you like the program.
+1.  **Plug the stick in your PC**. 
+1. [[Edit the list with ChanSort]].  
+1.  **Plug the stick in your TV again** and import the modified list.
+1.  **Make a donation** if you like the program.
 
 Export/import instructions for [[Hisense]], [[LG]], [[Panasonic]], [[Samsung]] TVs
 
