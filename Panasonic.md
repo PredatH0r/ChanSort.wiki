@@ -1,4 +1,4 @@
-2022 LS and LX series (Android)
+2022 LS/LX 500-700 series (Android)
 ---
 MENU / Picture / Picture mode / User defined / Contrast / 6x OK  
 
@@ -7,15 +7,13 @@ Scroll down to "Hotel Menu" and press OK.
 Select "Hotel Mode Activate" and press OK.  
 Now you can scroll down and use "TV to USB" and "USB to TV" functions.  
 
-When using "TV to USB", **DO NOT UNPLUG** the stick, even when the TV says "Upload OK".  
-(Quite often not all data has been written to the stick at that point and the list is broken.)    
-Unfortunately the function to safely remove a USB stick is missing on these models. The workaround is to:  
-Press **HOME, Settings, Device, Restart, Restart**. When the screen turns black, unplug the USB stick.
+When using "TV to USB", **DO NOT UNPLUG** the stick, even when the TV says "Upload OK". 
+Instead press HOME / Notifications / your USB device / Eject 
 
 
-Android models before 2022 LS and LX
+Android models before LS/LX 500-700 or the LS/LX 800 series
 ---
-unfortunately the data exported by these models is of no use.
+Unfortunately the data exported by these models is not compressed/encrypted in a way that prevents adding any support for it.
 
 
 Non-Android models Method 1 (newer Models / Software)
