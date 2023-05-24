@@ -20,7 +20,7 @@ Otherwise you can [send me an email](mailto:horst@beham.biz) **including your TV
 
 Links
 ---
-- Sven Ulrich's Website about channel list editors for [Samsung](http://www.ullrich.es/job/service-menue/lg-tlledit-lg-sendersortierung/) and [LG](http://www.ullrich.es/job/service-menue/lg-tlledit-lg-sendersortierung/) (German)
+- Sven Ulrich's archived website about channel list editors for [LG](https://web.archive.org/web/20140610005632/http://www.ullrich.es/faq-userappstore/channel-list-editor-fur-lg-und-samsung-tvs/lg-tlledit-lg-sendersortierung/) and Samsung  (German, 2014)
 - Thread on [LG-Forum](http://www.lg-forum.com/lg-led-plasma-lcd-fernseher/5098-channeleditor-68.html) which lead to the development of ChanSort
 - [OpenLG-TV](http://openlgtv.org.ru/wiki/index.php/Wiki_index) with some technical internals of the TV (although not quite up-to-date)
 - Article about ChanSort on [chip.de](http://www.chip.de/downloads/ChanSort_60828875.html)
